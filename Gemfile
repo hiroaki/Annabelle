@@ -115,7 +115,7 @@ gem 'omniauth-rails_csrf_protection'
 gem 'omniauth-github'
 gem 'rqrcode'
 gem 'activerecord-session_store'
-gem 'rails-i18n', '~> 8.1.0' # For Rails >= 8.0.0
+gem 'rails-i18n', '~> 8.1.1' # For Rails >= 8.0.0
 gem 'http_accept_language'
 gem 'flash_unified'
 
